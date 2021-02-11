@@ -10,7 +10,7 @@ For a video, the first column of the 'Preview box' will be populated with the in
 For a single image, the slider for the preview is not active, and the GUI should look like this:
 ![Image opened](https://github.com/combustionTools/flameTracker/blob/main/imagesWiki/video1.png)
 
-For multiple images, select all the desired files. After the selection, the Flame Tracker will ask you the frame rate that should be used for the images (to determine the duration of the sequence).
+For multiple images, select all the desired files. After the selection, the Flame Tracker will ask you for the frame rate that should be used for the images (to determine the duration of the sequence).
 ![Images opened](https://github.com/combustionTools/flameTracker/blob/main/imagesWiki/video2.png)
 
 To show the editing functions, we will consider the example video for simplicity (there are no differences with an image sequence). This video shows a flame spreading over a cotton sample against an air flow. Because of the experimental setup, the camera had to be tilted in order to show the entire sample through the available window, therefore the rectangular sample appears as a trapezoid. To correct the perspective, we need to specify the size of the sample (150 mm long and 50 mm wide) in the third column of the 'Preview box' under _Correction lengths (mm)_. To correct the image, we will have to click on the corners of the rectangular sample. After clicking on _Correct perspective_, a pop-up window will show the order of click to follow in the frame:
