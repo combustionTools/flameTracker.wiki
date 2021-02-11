@@ -6,6 +6,13 @@ A publication with a detailed explanation of objectives and capabilities of the 
 
 For issues with the code and/or the analysis, please attach screenshots or other useful information related to you problem with your questions.
 
+Get more information on:
+
+- [[Code and packages]]
+- [[Flame Tracker release (Windows)]]
+- [[Getting started: video editing]]
+
+
 
 Author: Luca Carmignani, PhD
 
