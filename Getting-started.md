@@ -1,4 +1,4 @@
-This guide refers to the installation of the Flame Tracker release (only for Windows users). If you want to use the scripts, the instructions are available in the README file.
+This guide refers to the installation of the Flame Tracker release (only for Windows users). If you want to use the scripts, the instructions are available in the README file (https://github.com/combustionTools/flameTracker/blob/main/README.md).
 
 1. To start, download the latest release available at: https://github.com/combustionTools/flameTracker/releases
 
@@ -23,3 +23,7 @@ This guide refers to the installation of the Flame Tracker release (only for Win
 
 ![Flame Tracker prompt](https://github.com/combustionTools/flameTracker/blob/main/imagesWiki/image5.PNG)
 
+**Troubleshooting**
+If you are not able to launch the flameTracker application, i.e. the window closes immediately after opening it or the executable disappears after you click on it, it might be your antivirus protection that is blocking the application.
+
+If the text and labels in the GUI are not fully visible, there is an issue between the Flame Tracker and the screen resolution you are using. You can try changing your display settings.
