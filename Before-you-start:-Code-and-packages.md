@@ -1,4 +1,4 @@
-Note: Windows users have the option to donwload the latest release with the executable file of the Flame Tracker [[Before you start: Release installation]]; in you already installed the Flame Tracker, you can skip this section and jump to [Getting started: Opening images and videos].
+Note: Windows users have the option to donwload the latest release with the executable file of the Flame Tracker [[Before you start: Release installation]]; in you already installed the Flame Tracker, you can skip this section and jump to [[Getting started: Opening images and videos]].
 
 Based on your operating system, use the appropriate folder (flameTracker_Win or flameTracker_Mac) available in combustionTools/flameTracker/scripts. Each folder contains five python files, and flameTracker.py is the main one containing the GUI structure.
 
