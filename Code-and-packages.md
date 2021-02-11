@@ -3,7 +3,7 @@ Note: Windows users have the option to donwload the latest release with the exec
 Based on your operating system, use the appropriate folder (flameTracker_Win or flameTracker_Mac) available in combustionTools/flameTracker/scripts. Each folder contains five Python files, and flameTracker.py is the main one containing the GUI structure.
 
 If you don't have Python3, here there are some information on how to install it on your computer:
-- https://installpython3.com/windows/
+- https://installpython3.com
 - https://www.python.org
 
 The packages required to run the code are (they can be installed with pip):
