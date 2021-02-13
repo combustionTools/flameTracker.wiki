@@ -8,11 +8,13 @@ For issues with the code and/or the analysis, please attach screenshots or other
 
 Get more information on:
 
-- [[Code and packages]]
-- [[Flame Tracker release (Windows)]]
-- [[Getting started: video editing]]
-
-
+- [[0. Codes and packages]]
+- [[1. Flame Tracker release (Windows)]]
+- [[2. Getting started: Video editing]]
+- [[3. Manual tracking]]
+- [[4. Luma tracking]]
+- [[5. Color tracking]]
+- [[6. Video tutorials]]
 
 Author: Luca Carmignani, PhD
 
