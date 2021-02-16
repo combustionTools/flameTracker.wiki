@@ -8,7 +8,7 @@ Jump to:
 
 - [[0. Codes and packages]]: install required packages and run the Flame Tracker as a Python file
 - [[1. Flame Tracker release (Windows)]]: use the Flame Tracker application (without the need of the code)
-- [[2. Getting started: Video editing]]: learn how to prepare and correct your video before the analysis
+- [[2. Video editing]]: learn how to prepare and correct your video before the analysis
 - [[3. Manual tracking]]: point-and-click method to track single or multiple points frame by frame
 - [[4. Luma tracking]]: transform images and frames to the YCrCb color space to detect a flame 
 - [[5. Color tracking]]: filter single RGB color channels to detect a flame
