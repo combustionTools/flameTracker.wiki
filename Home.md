@@ -4,19 +4,25 @@ The Flame Tracker is a Python-based video processing application designed for th
 
 In this guide you will find information on how to get started with the Flame Tracker, and how to use it. The Flame Tracker is open source and cross platform; Windows users can launch it with the executable release or the code, whereas MacOS and Linux users can only use the code (versions for these operating systems could be available in future releases).
 
-Jump to:
+Overview:
 
-- [[0. Codes and packages]]: install required packages and run the Flame Tracker as a Python file
-- [[1. Flame Tracker release (Windows)]]: use the Flame Tracker application (without the need of the code)
-- [[2. Video editing]]: learn how to prepare and correct your video before the analysis
-- [[3. Manual tracking]]: point-and-click method to track single or multiple points frame by frame
-- [[4. Luma tracking]]: transform images and frames to the YCrCb color space to detect a flame 
-- [[5. Color tracking]]: filter single RGB color channels to detect a flame
-- [[6. Video tutorials]]: helpful videos to learn how to use the Flame Tracker
+- [[0. Codes and packages]]: Install required packages and run the Flame Tracker as a Python file
+
+- [[1. Flame Tracker release (Windows)]]: Launch the Flame Tracker application (no code needed)
+
+- [[2. Video editing]]: Learn how to prepare and correct your video before the analysis
+
+- [[3. Manual tracking]]: Point-and-click method to track single or multiple points frame by frame
+
+- [[4. Luma tracking]]: Track a flame by transforming images and frames to the YCrCb color space
+ 
+- [[5. Color tracking]]: Track a flame region by filtering single RGB color channels
+
+- [[6. Video tutorials]]: Quick links to available video tutorial
 
 A publication with a detailed explanation of objectives and capabilities of the Flame Tracker is under preparation for the SoftwareX journal.
 
-For issues with the code and/or the analysis, please attach screenshots or other useful information related to you problem with your questions.
+For issues with the code and/or the analysis, please attach screenshots or other useful information related to your questions.
 
 Author: Luca Carmignani, PhD
 
