@@ -10,7 +10,7 @@ Overview:
 
 - [[1. Flame Tracker release (Windows)]]: Launch the Flame Tracker application (no code needed)
 
-- [[2. Video editing]]: Learn how to prepare and correct your video before the analysis
+- [[2. User interface and video editing]]: Learn how to prepare and correct your video before the analysis
 
 - [[3. Manual tracking]]: Point-and-click method to track single or multiple points frame by frame
 
