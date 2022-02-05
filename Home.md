@@ -25,3 +25,5 @@ Overview:
 A summary of the Flame Tracker motivations and functionalities is available in the journal publication (open access): 
 
 L. Carmignani, Flame Tracker: An image analysis program to measure flame characteristics, SoftwareX, 2021 (in Press), https://www.sciencedirect.com/science/article/pii/S2352711021000984?via%3Dihub
+
+For questions or feedback: flametrackercontact@gmail.com
