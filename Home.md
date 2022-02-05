@@ -4,6 +4,8 @@ The Flame Tracker is a Python-based video processing application designed for th
 
 In this guide you will find information on how to get started with the Flame Tracker, and how to use it. The Flame Tracker is open source and cross platform; Windows users can launch it with the executable release or the code, whereas MacOS and Linux users can only use the code (versions for these operating systems could be available in future releases).
 
+You can sign up for updates on new versions here: https://docs.google.com/forms/d/e/1FAIpQLSc73pIB-tiwwX9s0nAkJ12WQ9dFSfLL3er3lLuyeshLAXtvhA/viewform?usp=sf_link
+
 Overview:
 
 - [[0. Codes and packages]]: Install required packages and run the Flame Tracker as a Python file
