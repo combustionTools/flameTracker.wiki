@@ -18,7 +18,7 @@ Overview:
 
 - [[4. Luma tracking]]: Track a flame by transforming images and frames to the YCrCb color space
  
-- [[5. Color tracking]]: Track a flame region by filtering single RGB color channels
+- [[5. RGB tracking]]: Track a flame region by filtering single RGB color channels
 
 - [[6. Video tutorials]]: Quick links to available video tutorial
 
