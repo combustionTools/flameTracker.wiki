@@ -22,7 +22,7 @@ Overview:
 
 - [[6. HSV tracking]]: Track a flame region by filtering single RGB color channels
 
-- [[7.Video tutorials]]: Quick links to available video tutorial
+- [[7. Video tutorials]]: Quick links to available video tutorial
 
 A summary of the Flame Tracker motivations and functionalities is available in the journal publication (open access): 
 
